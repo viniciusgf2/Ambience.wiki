@@ -1,10 +1,15 @@
+# Creating a JEI Plugin
+Now that you're done with gradle in [[Getting Started|Getting-Started]], it's time to create your plugin.
+
 To create a custom ambience event for your mod it's very simple all you have to do is set the name of the event from your mod (usually it will be 
 an EventHandler class) to the `Ambience.ExternalEvent` event and create an event in the ambience.properties with the name of that event:
 
-Example:
-
 # In Ambience.properties file:
+Create a new entry for your event bellow the main events:
+
 ```event.playerhostile=pvpmusic1,pvpmusic2```
+
+obs.: External events have the highest priorities over all the others events
 
 # In Your Custom EventHandler class:
 ## To trigger an external event:
