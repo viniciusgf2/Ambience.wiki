@@ -5,7 +5,7 @@ The speaker will play a sound added by the [Ambience Speaker Resource Pack](http
 ![Speaker GUI](https://github.com/viniciusgf2/Ambience/blob/master/curseImgs/SpeakerGui.png?raw=true)
 
 ## Here you can configure:
-* Sound List - the Sound that will play 
+* Sound List - the Sound that will play (the list of sounds are created from the Ambience Resource Pack)
 * Delay - the time it will wait until play
 * Distance - it's the volume of the sound as far as it can be heard
 * Loop - if it will loop or not
