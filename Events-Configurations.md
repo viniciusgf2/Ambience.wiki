@@ -1,4 +1,4 @@
-For creating events you have to define the event type "." the name of the event = file name without extension. The way you create an event varies for the main events, special events, the dimensions events and for the regions powered by redstone and note that events have priorities over others.
+For creating events you have to define the event type "." the name of the event = file name without extension or multiple file names separated by comma. The way you create an event varies for the main events, special events, the dimensions events and for the regions powered by redstone and note that events have priorities over others.
 
 
 **Main Events are created by: (Highest Priorities Events)**
