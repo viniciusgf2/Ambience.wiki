@@ -10,4 +10,4 @@ Reference this wiki for overall direction.
 ## For Developers:
 How to integrate the Ambience mod in your mod:
 - How to configure your gradlew to include the Ambience mod see [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Getting-Started)
-- Creating custom events for your mod see
+- Creating custom events for your mod see [External Events](https://github.com/viniciusgf2/Ambience/wiki/External-Events)
