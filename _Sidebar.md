@@ -19,4 +19,4 @@
 
 ### Integration with Mods
 - [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Getting-Started)
-- Making Custom Events
+- [Making Custom Events](https://github.com/viniciusgf2/Ambience/wiki/External-Events)
