@@ -5,4 +5,4 @@ The Ambience mod have one configuration file inside the ambience_music folder, t
 1.  enabled - Enables or disables the mod set it as **true** or **false** (default value: **true**)
 2.  ShowUpdateNotifications - It will show in the chat when you enter a world if there is update for the mod, it not only show if there is updates for the ambience mod but it will show if any mod installed that the dev had configurated the forge update system have updates too (default value: **false**)
 
-For the events see the [ Events Guide](www.google.com.br)
+For the events see the [[Events Guide|Events]]
