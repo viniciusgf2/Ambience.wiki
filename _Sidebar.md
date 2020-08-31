@@ -1,3 +1,6 @@
+## Home
+- [[Home|Home]]
+
 ### Setup
 
 - [Installing Guide](https://github.com/viniciusgf2/Ambience/wiki/Installing-Guide)
