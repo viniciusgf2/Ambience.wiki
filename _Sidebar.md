@@ -2,6 +2,7 @@
 
 - [Installing Guide](https://github.com/viniciusgf2/Ambience/wiki/Installing-Guide)
 - [Ambience configurations](https://github.com/viniciusgf2/Ambience/wiki/Ambience-Configurations)
+- [Ambience Resource Pack]()
 
 ### Events
 - [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Events)
