@@ -1,7 +1,7 @@
-For creating events you have to define the event type and the name of the event for the main events and there some special ones listed bellow for the dimensions and the regions powered by redstone and note that events have priorities over others.
+For creating events you have to define the event type "." the name of the event = file name without extension. The way you create an event varies for the main events, special events, the dimensions events and for the regions powered by redstone and note that events have priorities over others.
 
 
-**Main Events are created by:**
+**Main Events are created by: (Highest Priorities Events)**
 > event.[event name] = [music list separated by comma]
 
 Example:
