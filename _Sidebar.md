@@ -4,5 +4,5 @@
 - [Ambience configurations](https://github.com/viniciusgf2/Ambience/wiki/Ambience-Configurations)
 
 ### Events
-- Getting Started
+- [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Events)
 - Configuring Events
