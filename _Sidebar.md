@@ -9,7 +9,7 @@
 
 ### Blocks
 - [Speaker](https://github.com/viniciusgf2/Ambience/wiki/Speaker-Block)
-- Alarm
+- [Alarm](https://github.com/viniciusgf2/Ambience/wiki/Alarm)
 - Song Switcher
 - The Bell
 
