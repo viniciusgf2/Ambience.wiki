@@ -5,4 +5,4 @@ The events controls when a music will be played in the game, it's the core of th
 - Default "P" - Reloads the configurations from the ambience.properties file in game
 - Default "o" - Force Play ( if the musics stops playing for any reason )
 
-See Configuring Events do edit your own events for the mod
+See [Configuring Events](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations) do edit your own events for the mod
