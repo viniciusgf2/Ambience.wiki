@@ -50,7 +50,7 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 
 ***
 
-**Dimension Events are created by:**
+## Dimension Events are created by:
 > dimension.[dimension id] = [music list separated by comma]
 
 Example:
@@ -61,7 +61,7 @@ It will play that 1 music while you are in the deep dark dimension.
 
 ***
 
-**MOB Events are created by:**
+## MOB Events are created by:
 > mob.[mob name] = [music list separated by comma]
 
 Example:
@@ -72,7 +72,7 @@ It will play that 3 musics if you are attacking or beeing attacked by the wrough
 
 ***
 
-**Area Events are created by:**
+## Area Events are created by:
 > area.[area name] = [music list separated by comma]
 
 Example:
@@ -83,7 +83,18 @@ It will play that 1 music if you are inside the Shop area.
 
 ***
 
-**Biome Events are created by:**
+## Area Powered by Redstone Events are created by:
+> area.[area name].[signal strength] = [music list separated by comma]
+
+Example:
+
+*  area.Shop.15=shop
+
+It will play that 1 music if you are inside the Shop area when there is a Song Switcher inside that area receiving a redstone signal with 15 of strength.
+
+***
+
+## Biome Events are created by:
 > biome.[biome name] = [music list separated by comma]
 
 Obs.: Biomes that have spaces in their names replace the spaces with "+"
@@ -96,3 +107,31 @@ It will play that 3 musics if you are inside the "Sunflower Plains" biome.
 
 ***
 
+
+# Biome Tags - Medium/Low Priority
+These make use of the forge biome dictionary (Casing is ignored)
+There's primary and secondary tags. All primary tags will get checked before the secondary ones
+[Forge Biomes Dictionary](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java)
+
+
+## Primary Tag Biome Events are created by:
+> primarytag.[biome name] = [music list separated by comma]
+
+Example:
+
+* primarytag.ocean=ocean
+
+It will play that 1 music when you are in the ocean biome.
+
+***
+
+## Secondary Tag Biome Events are created by:
+> secondarytag.[biome name] = [music list separated by comma]
+
+Example:
+
+* secondarytag.beach=beach
+
+It will play that 1 music when you are in the beach biome.
+
+***
