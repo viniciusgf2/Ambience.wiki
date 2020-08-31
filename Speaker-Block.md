@@ -1,5 +1,3 @@
-# Speaker
-
 ![Speaker](https://github.com/viniciusgf2/Ambience/blob/master/curseImgs/speaker.png?raw=true)
 
 The speaker will play a sound added by the [Ambience Speaker Resource Pack](https://mega.nz/file/6Q0HhAbD#g5B60BRqFogz0B_UXbYCllbE66a_XmlSkaWF3XWXPJw) when powered by redstone, to configure the sound that it will play you have to right click the speaker with the soundnizer tool to open the configuration GUI bellow:
