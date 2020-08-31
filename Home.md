@@ -5,7 +5,7 @@ Reference this wiki for overall direction.
 
 ## For Players:
 - To install Ambience in your game, see [Installing Guide](https://github.com/viniciusgf2/Ambience/wiki/Installing-Guide) section.
-- How to configure the events click here.
+- How to configure the events [click here](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations).
 
 ## For Developers:
 - How to integrate the Ambience mod in your mod.
