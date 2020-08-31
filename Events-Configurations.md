@@ -10,6 +10,44 @@ Example:
 
 It will play that 3 musics randomly while you are in the game Main Menu.
 
+## Main Events List:
+
+- attacked - Triggered when attacking or beeing attacked
+- boat - Triggered when ridding a boat
+- boss - Triggered when there is that boss bar overlay in the screen
+- bossEnderDragon - Triggered when there is the Ender Dragon bar overlay in the screen 
+- bossWither - Triggered when there is the Wither bar overlay in the screen 
+- connecting - Triggered when connecting to a server
+- credits - Triggered when you are in the credits screen
+- deepUnderground - Triggered when the player is bellow the layer 20 and there isn't any block above him.
+- disconnected - Triggered when disconnected from a server
+- dripwaterincave - Triggered when there is drip water inside a cave
+- dying - Triggered when the player's hp is bellow 7
+- end - Triggered when the player is in the End Dimension
+- falling - Triggered when the player is falling for more than 15 blocks
+- fishing - Triggered when the player is fishing
+- flyingelytra - Triggered when the player is flying with an elytra
+- gameover - Triggered when the player is in the gameover screen
+- generic - Triggered when none of the events get triggered
+- highUp - Triggered when the player is above the layer 128
+- horde - Triggered when there are more than 5 hostile mobs nearby the player
+- horse - Triggered when ridding a horse
+- lava - Triggered when the player is inside the lava
+- mainMenu - Triggered when the player is in the Main Menu screen
+- minecart - Triggered when ridding a minecart
+- nether - Triggered when the player is in the Nether
+- night - Triggered when is night
+- paused - Triggered when in Game Menu
+- pig - Triggered when ridding a pig
+- pumpkinHead - Triggered when wearing a pumpkin in the head
+- rain - Triggered when it's raining
+- sleeping - Triggered when sleeping in a bed
+- underground - Triggered when the player is bellow the layer 55 and there isn't any block above him.
+- underwater - Triggered when the player is in water
+- village - Triggered when there at least 3 villagers nearby the player
+- villageNight - Triggered when there at least 3 villagers nearby the player and is night
+
+
 ***
 
 **Dimension Events are created by:**
@@ -57,29 +95,4 @@ Example:
 It will play that 3 musics if you are inside the "Sunflower Plains" biome.
 
 ***
-
-## Main Events List:
-
-### List of the High Priorities Events
-
-- mainMenu
-- boss
-- underground
-- deepUnderground
-- village
-- underwater
-- night
-- rain
-- fishing
-- boat
-- horde
-- horse
-- highUp
-- attacked
-- generic
-- connecting
-- disconnected
-- paused
-- falling
-- dripwaterincave
 
