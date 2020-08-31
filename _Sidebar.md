@@ -8,7 +8,7 @@
 - [Configuring Events](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations)
 
 ### Blocks
-- Speaker
+- [Speaker](https://github.com/viniciusgf2/Ambience/wiki/Speaker-Block)
 - Alarm
 - Song Switcher
 - The Bell
