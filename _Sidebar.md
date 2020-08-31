@@ -13,5 +13,6 @@
 - [Song Switcher](https://github.com/viniciusgf2/Ambience/wiki/Song-Switcher)
 - [The Bell](https://github.com/viniciusgf2/Ambience/wiki/Bell)
 
-### Items
+### Creating Regions
+- Getting Started
 - The Soundnizer
