@@ -15,4 +15,4 @@
 
 ### Creating Regions
 - [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Region-Creation)
-- The Soundnizer
+- [The Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer)
