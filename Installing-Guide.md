@@ -14,4 +14,4 @@ To install the mod is like any other mod, throw it at your /mods folders and the
 ## 2. Or Create your own music pack:
 After installing the mod and loading the game 1 time a folder ambience_music will be created in your game root folder with one file inside the ambience.properties that is the main configuration file for all the events within this mod.
 
-To add your musics you have to create a folder inside the ambience_music with the name "music" and copy your .mp3 music files inside and follow the [Events Guide](www.google.com.br) to make the musics play
+To add your musics you have to create a folder inside the ambience_music with the name "music" and copy your .mp3 music files inside and follow the [Events Guide](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations) to make the musics play
