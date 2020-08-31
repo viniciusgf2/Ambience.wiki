@@ -4,7 +4,7 @@ This wiki aims to give a high-level view of Ambience for players and what it tak
 Reference this wiki for overall direction.
 
 ## For Players:
-- To install Ambience in your game, see Installing Guide section.
+- To install Ambience in your game, see [Installing Guide](https://github.com/viniciusgf2/Ambience/wiki/Installing-Guide) section.
 - How to configure the events click here.
 
 ## For Developers:
