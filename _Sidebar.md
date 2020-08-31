@@ -14,5 +14,5 @@
 - [The Bell](https://github.com/viniciusgf2/Ambience/wiki/Bell)
 
 ### Creating Regions
-- Getting Started
+- [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Region-Creation)
 - The Soundnizer
