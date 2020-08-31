@@ -16,3 +16,7 @@
 ### Creating Regions
 - [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Region-Creation)
 - [The Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer)
+
+### Integration with Mods
+- Getting Started
+- Making Custom Events
