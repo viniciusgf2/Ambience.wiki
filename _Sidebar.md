@@ -6,3 +6,12 @@
 ### Events
 - [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Events)
 - [Configuring Events](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations)
+
+### Blocks
+- Speaker
+- Alarm
+- Song Switcher
+- The Bell
+
+### Items
+- The Soundnizer
