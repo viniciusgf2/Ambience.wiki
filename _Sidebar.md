@@ -18,5 +18,5 @@
 - [The Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer)
 
 ### Integration with Mods
-- Getting Started
+- [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Getting-Started)
 - Making Custom Events
