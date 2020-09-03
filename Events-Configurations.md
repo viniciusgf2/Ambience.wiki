@@ -64,11 +64,14 @@ It will play that 1 music while you are in the deep dark dimension.
 ## MOB Events are created by:
 > mob.[mob name] = [music list separated by comma]
 
-Example:
+Note: Mobs that have spaces in their names must be replaced with the "+" sign
+
+Examples:
 
 *  mob.wroughtnaut=Boss1,Boss2,Boss3
+*  mob.wither+skeleton=wither
 
-It will play that 3 musics if you are attacking or beeing attacked by the wroughtnaut.
+It will play that musics if you are attacking or beeing attacked by the mobs.
 
 ***
 
@@ -97,7 +100,7 @@ It will play that 1 music if you are inside the Shop area when there is a Song S
 ## Biome Events are created by:
 > biome.[biome name] = [music list separated by comma]
 
-Obs.: Biomes that have spaces in their names replace the spaces with "+"
+Note: Biomes that have spaces in their names replace the spaces with "+" sign
 
 Example:
 
