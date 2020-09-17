@@ -4,5 +4,7 @@ The events controls when a music will be played in the game, it's the core of th
 
 - Default "P" - Reloads the configurations from the ambience.properties file in game
 - Default "o" - Force Play ( if the musics stops playing for any reason )
+- Play Music Shortcut [1 - 5] - Play the music specified in the ambience.properties file for the shortcuts from 1 to 5.
+- Ocarina btn [1 - 5 ] - Play one note from the ocarina
 
 See [Configuring Events](https://github.com/viniciusgf2/Ambience/wiki/Events-Configurations) do edit your own events for the mod
