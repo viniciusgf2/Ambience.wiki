@@ -37,10 +37,13 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 - minecart - Triggered when ridding a minecart
 - nether - Triggered when the player is in the Nether
 - night - Triggered when is night
+- oceanMonument - Triggered when there are more than 3 guardians near the player
 - paused - Triggered when in Game Menu
 - pig - Triggered when ridding a pig
 - pumpkinHead - Triggered when wearing a pumpkin in the head
 - rain - Triggered when it's raining
+- ranch - Triggered when there are more than 15 passive animals near the player
+- ranchNight- Triggered when there are more than 15 passive animals near the player at night
 - sleeping - Triggered when sleeping in a bed
 - underground - Triggered when the player is bellow the layer 55 and there isn't any block above him.
 - underwater - Triggered when the player is in water
@@ -94,6 +97,26 @@ Example:
 *  area.Shop.15=shop
 
 It will play that 1 music if you are inside the Shop area when there is a Song Switcher inside that area receiving a redstone signal with 15 of strength.
+
+***
+
+## Ocarina Events are created by:
+> ocarina.[song name] = [ocarina buttoms numbers to activate the song]
+
+:heavy_exclamation_mark:Note: The Ocarina have only 7 possible song names:
+* sunssong
+* songofstorms
+* bolerooffire
+* horsesong
+* serenadeofwater
+* preludeoflight
+* minuetofforest
+
+Example:
+
+* ocarina.sunssong=3,2,1,3,2,1
+
+It will play the Sun's Song
 
 ***
 
