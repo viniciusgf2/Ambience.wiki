@@ -1,0 +1,3 @@
+<p><img src="https://github.com/viniciusgf2/Ambience/blob/master/curseImgs/horn.png?raw=true" width="275" height="158"></p>
+
+The horn is a very powerful item that causes fear in the hearts of your enemies and encourages your allies in the battle field,when played it can be heard from very far will push the enemies and entities in front of it by a 5 blocks radius and it will gives the players nearby speed and resistance for 1 minute.
