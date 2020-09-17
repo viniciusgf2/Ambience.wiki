@@ -103,7 +103,7 @@ It will play that 1 music if you are inside the Shop area when there is a Song S
 ## Ocarina Events are created by:
 > ocarina.[song name] = [ocarina buttoms numbers to activate the song]
 
-:heavy_exclamation_mark:Note: The Ocarina have only 7 possible song names:
+:heavy_exclamation_mark:Note: The [[Ocarina|Ocarina]] have only 7 possible song names:
 * sunssong
 * songofstorms
 * bolerooffire
