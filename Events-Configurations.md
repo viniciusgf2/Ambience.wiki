@@ -53,6 +53,19 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 
 ***
 
+## Shortcut Events are created by:
+> event.shortcut[0-4] = [music list separated by comma]
+
+Example:
+
+*  event.shortcut0=dwarvenhobbit
+
+It will play that 1 music when you press the key linked to that shortcut.
+
+:heavy_exclamation_mark:Note: If you hold the sneaking key ("CTRL" Key in 1.12) while pressing the shortcut it will send the music to all the players in the server if you are an admin.
+
+***
+
 ## Dimension Events are created by:
 > dimension.[dimension id] = [music list separated by comma]
 
