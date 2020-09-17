@@ -23,6 +23,11 @@
 
 :bell: [The Bell](https://github.com/viniciusgf2/Ambience/wiki/Bell)
 
+### Items
+:mega: [Horn](https://github.com/viniciusgf2/Ambience/wiki/Speaker-Block)
+
+:musical_score: [Ocarina](https://github.com/viniciusgf2/Ambience/wiki/Alarm)
+
 ### Creating Regions
 :sunrise_over_mountains: [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Region-Creation)
 
