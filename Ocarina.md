@@ -1,6 +1,6 @@
 <img src="https://github.com/viniciusgf2/Ambience/blob/master/curseImgs/ocarina.png?raw=true" width="256" height="186">
 
-The legend says that this ocarina was left forgotten on this world by a great hero and if played correctly it do powerful things, it can't be crafted only found in chests.
+The legend says that this ocarina was left forgotten on this world by a great hero and if played correctly it do powerful things, it can't be crafted only found in chests and consumes a little bit of the player XP when played, have 20 of durability.
 
 There are 7 know songs that you can play and the buttons for playing the songs can be configurated in the ambience.properties:
 
