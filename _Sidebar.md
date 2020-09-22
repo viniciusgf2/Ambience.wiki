@@ -28,10 +28,12 @@
 
 :musical_score: [[Ocarina|Ocarina]]
 
-### Creating Regions
+### Regions
 :sunrise_over_mountains: [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Region-Creation)
 
 :musical_note: [The Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer)
+
+:page_with_curl: [[Area Commands | Area Commands]]
 
 ### Integration with Mods
 :computer: [Getting Started](https://github.com/viniciusgf2/Ambience/wiki/Getting-Started)
