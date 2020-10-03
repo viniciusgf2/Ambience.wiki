@@ -1,6 +1,10 @@
 You can create custom regions in your world to play musics when the player are inside of the region, so you can create different regions in your world for different purposes like a region for when you are inside a house or shopping mall, or in a port area, it is up to you how you will define the regions.
 
-## How to create a Region
+## How to add new regions in the ambience.properties file
+1.Locate and open the your ambience.properties file under ambience_music folder.
+2.Add a new line like area.[areaname]=[music names separated by comma]
+
+## How to create a Region in Game
 1. First select your [Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer) in your hotbar.
 2. Left-Click with the soundnizer in your hand in any block of the world, it will show the first selected coordinates on the screen if success
 3. Right-Click in another block in the world with the soundnizer, it will show the second selected coordinates on the screen if success and show the selected area
