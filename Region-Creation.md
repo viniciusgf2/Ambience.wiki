@@ -1,6 +1,6 @@
 You can create custom regions in your world to play musics when the player are inside of the region, so you can create different regions in your world for different purposes like a region for when you are inside a house or shopping mall, or in a port area, it is up to you how you will define the regions.
 
-## How to add new regions in the ambience.properties file
+## How to add new Regions in the ambience.properties file
 1. Locate and open the your ambience.properties file under ambience_music folder.
 2. Add a new line like area.[areaname]=[music names separated by comma]
 
