@@ -4,6 +4,8 @@ You can create custom regions in your world to play musics when the player are i
 1. Locate and open the your ambience.properties file under ambience_music folder.
 2. Add a new line like area.[areaname]=[music names separated by comma]
 
+Obs.: The music names must be exactly as the mp3 file name without the extension ".mp3"
+
 ## How to create a Region in Game
 1. First select your [Soundnizer Tool](https://github.com/viniciusgf2/Ambience/wiki/Soundnizer) in your hotbar.
 2. Left-Click with the soundnizer in your hand in any block of the world, it will show the first selected coordinates on the screen if success
