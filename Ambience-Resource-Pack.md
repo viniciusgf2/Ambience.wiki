@@ -18,9 +18,12 @@ The Ambience Reource Pack add the sounds that will be listed in the speaker and 
 ```
 5. Add your .ogg file in the ../AmbienceSounds/assets/ambience/sounds folder.
 
-## To add Cinematic Transitions to the resource pack:
+# Cinematic Transition on entering Regions or Structures
+![transition](https://i.giphy.com/media/iDgh6lterbr6KxMgJx/giphy.webp)
+
 You can add custom images transition to the areas created by you in game, if you put an .png image with the same exact name as your area inside the ambience resource pack, to do so:
 
+## To add Cinematic Transitions to the resource pack:
 1. Download the base texture pack [here](https://mega.nz/file/6Q0HhAbD#g5B60BRqFogz0B_UXbYCllbE66a_XmlSkaWF3XWXPJw).
 2. Extract the .zip somewhere in your disc
 3. Go to ../AmbienceSounds/assets/ambience/textures/transitions
