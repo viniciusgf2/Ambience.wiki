@@ -77,6 +77,25 @@ It will play that 1 music while you are in the deep dark dimension.
 
 ***
 
+## Potions Events are created by:
+> effect.[potion name] = [music list separated by comma]
+
+> effect.[potion name].[DimensionID(Optional)] = [music list separated by comma]
+
+Example:
+
+*  effect.nightVision=visionbeyondreach  (1.12 version)
+*  effect.night_vision=visionbeyondreach (1.15 version)
+
+It will play that 1 music while the potion effect still on.
+
+:heavy_exclamation_mark:Note: You can also play diferent music per dimension by putting the dimension ID in the config:
+
+*  effect.nightVision.-1=visionbeyondreachNether  (1.12 version)
+*  effect.night_vision.-1=visionbeyondreachNether (1.15 version)
+
+***
+
 ## MOB Events are created by:
 > mob.[mob name] = [music list separated by comma]
 
