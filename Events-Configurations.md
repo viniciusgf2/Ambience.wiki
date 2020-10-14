@@ -12,6 +12,7 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 
 ## Main Events List:
 
+- advancement - Triggered when the player unlock an advancement
 - attacked - Triggered when attacking or beeing attacked
 - boat - Triggered when ridding a boat
 - boss - Triggered when there is that boss bar overlay in the screen
@@ -33,6 +34,7 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 - horde - Triggered when there are more than 5 hostile mobs nearby the player
 - horse - Triggered when ridding a horse
 - lava - Triggered when the player is inside the lava
+- loadingWorld - Triggered when the world is loading
 - mainMenu - Triggered when the player is in the Main Menu screen
 - minecart - Triggered when ridding a minecart
 - nether - Triggered when the player is in the Nether
@@ -44,6 +46,7 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 - rain - Triggered when it's raining
 - ranch - Triggered when there are more than 15 passive animals near the player
 - ranchNight- Triggered when there are more than 15 passive animals near the player at night
+- riding - Triggered when the player are riding an entity
 - sleeping - Triggered when sleeping in a bed
 - underground - Triggered when the player is bellow the layer 55 and there isn't any block above him.
 - underwater - Triggered when the player is in water
@@ -107,6 +110,19 @@ Examples:
 *  mob.wither+skeleton=wither
 
 It will play that musics if you are attacking or beeing attacked by the mobs.
+
+***
+
+***
+
+## Riding mob events are created by:
+> event.riding.[mob name] = [music list separated by comma]
+
+:heavy_exclamation_mark:Note: Mobs that have spaces in their names must be replaced with the "+" sign
+
+Example:
+
+*  event.riding.firedragon=ridingDragon
 
 ***
 
