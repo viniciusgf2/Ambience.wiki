@@ -48,11 +48,23 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 - ranchNight- Triggered when there are more than 15 passive animals near the player at night
 - riding - Triggered when the player are riding an entity
 - sleeping - Triggered when sleeping in a bed
-- underground - Triggered when the player is bellow the layer 55 and there isn't any block above him.
+- underground - Triggered when the player is bellow the layer 55 and there isn't any block above him
 - underwater - Triggered when the player is in water
 - village - Triggered when there at least 3 villagers nearby the player
 - villageNight - Triggered when there at least 3 villagers nearby the player and is night
-
+- mineshaft - Triggered when inside a mineshaft 
+- endCity - triggered when inside end city
+- mansion -  triggered when inside the mansion
+- jungleTemple - triggered when inside the jungleTemple 
+- stronghold - triggered when inside the stronghold
+- swampHut - triggered when inside the swampHut
+- fortress - triggered when inside the Nether Fortress
+- deserttemple - triggered when inside the desert temple 
+- deserttemple - triggered when inside the desert temple 
+- igloo - triggered when inside the igloo 
+- oceanruin- triggered when inside a ocean ruin
+- pillageroutpost - triggered when inside a pillager outpost
+- shipwreck - triggered when inside a ship wreck
 
 ***
 
