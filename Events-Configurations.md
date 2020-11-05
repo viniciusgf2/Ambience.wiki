@@ -53,13 +53,12 @@ It will play that 3 musics randomly while you are in the game Main Menu.
 - village - Triggered when there at least 3 villagers nearby the player
 - villageNight - Triggered when there at least 3 villagers nearby the player and is night
 - mineshaft - Triggered when inside a mineshaft 
-- endCity - triggered when inside end city
+- endcity - triggered when inside end city
 - mansion -  triggered when inside the mansion
-- jungleTemple - triggered when inside the jungleTemple 
+- jungletemple - triggered when inside the jungle temple 
 - stronghold - triggered when inside the stronghold
 - swampHut - triggered when inside the swampHut
 - fortress - triggered when inside the Nether Fortress
-- deserttemple - triggered when inside the desert temple 
 - deserttemple - triggered when inside the desert temple 
 - igloo - triggered when inside the igloo 
 - oceanruin- triggered when inside a ocean ruin
